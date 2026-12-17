@@ -1,0 +1,13 @@
+[
+    {
+        "ip": "185.220.101.45",
+        "attack_type": "Brute Force + User Enumeration",
+        "failed_attempts": 6,
+        "users": [
+            "admin",
+            "root",
+            "test",
+            "ubuntu"
+        ]
+    }
+]
